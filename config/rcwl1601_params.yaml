@@ -1,0 +1,19 @@
+rcwl1601_range_node:
+  ros__parameters:
+    # ── Fake Mode ──────────────────────────────────────
+    fake_mode: true             # true: random data, false: real GPIO
+
+    # ── GPIO Pins (BCM numbering) ─────────────────────
+    trig_pin: 24                # trigger output pin
+    echo_pin: 23                # echo input pin
+
+    # ── Publish Rate ────────────────────────────────────
+    publish_rate: 10.0          # Hz (max ~20 Hz, 50 ms cycle)
+
+    # ── TF Frame ────────────────────────────────────────
+    frame_id: "ultrasonic_link"
+
+    # ── Range Limits ───────────────────────────────────
+    min_range: 0.02             # meters (2 cm)
+    max_range: 4.50             # meters (450 cm)
+    field_of_view: 0.5236       # radians (~30 degrees)
